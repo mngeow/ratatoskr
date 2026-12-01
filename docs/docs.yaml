@@ -1,0 +1,5 @@
+name: Ratatoskr
+slug: ratatoskr
+tagline: Cross-machine MCP agent messaging daemon, host/agent cards, network TUI, and participant API
+category: app
+repo: https://forge.shared.ngeow.dev/mngeow/ratatoskr
